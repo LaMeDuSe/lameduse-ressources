@@ -5,9 +5,11 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 ## Commandes
 
 ### Télécharges les dépendances
+>
 > npm ci
 
 ### Construit l'application
+>
 > npm run build
 
 ## Available Scripts

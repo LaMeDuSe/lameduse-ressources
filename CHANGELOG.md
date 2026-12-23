@@ -1,5 +1,22 @@
 # LaMeDuSe Change Log
 
+# [1.2.0](https://github.com/LaMeDuSe/lameduse-ressources/compare/v1.1.0...v1.2.0) (2026-12-23)
+
+
+### Bug Fixes
+
+* dockerfile ([e4c72fd](https://github.com/LaMeDuSe/lameduse-ressources/commit/e4c72fd97d9320fb941ceeb776b0433e50da1b22))
+* Dockerfile ([99583ef](https://github.com/LaMeDuSe/lameduse-ressources/commit/99583ef3682a8521d3703a26f6b0b4557906d3d5))
+* error exist 1 ([5b3c550](https://github.com/LaMeDuSe/lameduse-ressources/commit/5b3c550e81b3f89720177129398dfa81d794c3fe))
+* nginx.conf ([b7fb21b](https://github.com/LaMeDuSe/lameduse-ressources/commit/b7fb21bd865898d3fb46763e21b05fc22dee02af))
+
+
+### Features
+
+* add update_image.sh ([655ec0f](https://github.com/LaMeDuSe/lameduse-ressources/commit/655ec0f4d10ff2c1f04fe164e256e7e4e699564e))
+* change build registry ([260af24](https://github.com/LaMeDuSe/lameduse-ressources/commit/260af244597c169a4e9d7407552680790abf7c21))
+* docker-compose.yaml ([74c1be8](https://github.com/LaMeDuSe/lameduse-ressources/commit/74c1be88a44b7726c7a2d6426f582bc3a7f83a48))
+
 # [1.1.0](https://github.com/LaMeDuSe/lameduse-ressources/compare/v1.0.0...v1.1.0) (2024-08-18)
 
 
